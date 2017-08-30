@@ -12,15 +12,16 @@ The first step and foremost step to draw a class diagram is to identify the clas
 7. Finally, when I come back to github website and refresh it, I found the folders which I have added in the local path.
 
 ### Creating Tasks, Iteration and MileStones:
-1. I have the issues tab where I can create an issue. So I created 5 issues - Adding Dependent Details, Date Format, Develop Questionnare, Drop downs not populating.
-2. While creating an issue, we can give the issue type, assignee, estimate and milestone.
-3. Login to ZenHub, with GitHub account, do authorize it while logging in
-4. Then we will find our repository directly with the issues populated in the New Issues Column
-5. We can change the status of the issue to a backlog,if its not completed within the end date of the milestone, or In-Progress, Done, Review State, Closed State etc.
-6. So once we are done with the issues, we can have track of issue progress through a analysis graph called burndown chart.
+1. I have the issues tab where I can create an issue. So I created 5 issues - Adding Dependent Details, Date Format, Develop Questionnare, Drop downs not populating and Phone Number Format.
+2. While creating the above issues, I have given the issue type in which a couple are enhancement, another couple are bugs and the other as a question. 
+3. In the process, I have also given the estimate and the milestone, so that the assignee knows how serious particular issue is and the assignee can prioritize working on the issues accordingly. I have also created three milestones for the above five issues.
+3. Then I login to ZenHub, with GitHub account, and authorized it while logging in.
+4. Then I found my repository directly with the issues populated in the New Issues Column.
+5. I changed status of the issue to a backlog,if its not completed within the end date of the milestone, or In-Progress, Done, Review State, Closed State etc.
+6. So once I am done with the issue status, I wanted to track the issue progress through a analysis graph called burndown chart. So I just got a burndown chart for each milestone.
 
 ### Create Wiki:
-1. Get back to github website. You will find an option to create a wiki
-2. Wiki is a page where you can write some HTML code or write some description or notes about a particular project.
-3. Click on create new, and then you will find the basic HTML tags, and work area below it, where you can code.
+1. Then, I again get back to github website to create a wiki.
+2. Wiki is a page where we can write some HTML code or write some description or notes about a particular project.
+3. I created a new wiki, and then I found the basic HTML tags, and work area below it, where I can code or give some description of the particular assignment.
  
