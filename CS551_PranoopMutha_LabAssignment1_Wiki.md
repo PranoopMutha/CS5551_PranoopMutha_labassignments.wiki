@@ -4,13 +4,12 @@ The first step and foremost step to draw a class diagram is to identify the clas
 
 
 ### Creating GitHub and sync the files to remote GitHub:
-1. Login to github.com (github website) and create a new repository by name "CS5551_yourname_labassignments" in remote github.
-2. Clone it to Local Machine.
-3. Create two directories namely documentation and source in the local path
-4. Now Open GitHub desktop app and give summary and description
-5. Then Click on Commit to master.
-6. Next. click on push to origin.
-7. Then you again come back to github website and refresh it. You will find the folders which you added in the local path.
+1. Login to github.com (github website) and I created a new repository by name "CS5551_PranoopMutha_labassignments" in remote github
+2. Then, I have cloned it to Local Machine.
+3. The next step is I created two directories namely documentation and source in the local path.
+4. Now I opened GitHub desktop app, where I can see the two directories I have created. Then I gave summary and description and clicked on Commit to master.
+5. Next, I clicked on push to origin.
+7. Finally, when I come back to github website and refresh it, I found the folders which I have added in the local path.
 
 ### Creating Tasks, Iteration and MileStones:
 1. We also have an option of creating a task or issue in github website. 
