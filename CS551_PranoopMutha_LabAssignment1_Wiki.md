@@ -1,4 +1,7 @@
-# Summary of Class Diagram, Creating Board, Iterations, Tasks and Analytics Graphs
+# Summary of Drawing Class Diagram, Creating Board, Iterations, Tasks and Analytics Graphs
+### Draw a Class Diagram
+The first step and foremost step to draw a class diagram is to identify the classes, attributes,methods, access specifiers. Then, you need to mapping between the classes. Sign in to Creately.com and click on create, then it will ask for type of diagram (flowchart, U MOckup, charts, UML class, UML sequence,..etc). Then you will find two types of templates. One is a blank diagram and the other is a diagram containing in built templates. You can select either of them depending upon your requirements. Then you also need to give the label and description for the document. After giving the details, click on Create Document. Then you can start creating the class diagram. You can find the classes, interfaces, packages,enumerations on the left side, which you need to drag and place it. Whenever you click on the class diagram, you can find a small box popping up in which we can give the mapping relationship.
+
 
 ### Creating GitHub and sync the files to remote GitHub:
 1. Login to github.com (github website) and create a new repository by name "CS5551_yourname_labassignments" in remote github.
