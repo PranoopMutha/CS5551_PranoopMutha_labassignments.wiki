@@ -12,7 +12,7 @@ The first step and foremost step to draw a class diagram is to identify the clas
 7. Finally, when I come back to github website and refresh it, I found the folders which I have added in the local path.
 
 ### Creating Tasks, Iteration and MileStones:
-1. I have the issues tab where I can create an issue. So I created 5 issues (). 
+1. I have the issues tab where I can create an issue. So I created 5 issues - Adding Dependent Details, Date Format, Develop Questionnare, Drop downs not populating.
 2. While creating an issue, we can give the issue type, assignee, estimate and milestone.
 3. Login to ZenHub, with GitHub account, do authorize it while logging in
 4. Then we will find our repository directly with the issues populated in the New Issues Column
